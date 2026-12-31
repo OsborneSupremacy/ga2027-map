@@ -38,6 +38,7 @@
         {
             "type": "parking",
             "name": "332 State Lot",
+            "address": "332 W State St, Milwaukee, WI 53203",
             "price": "$$",
             "volunteer": true,
             "lat": 43.0435,
@@ -80,6 +81,7 @@
         {
             "type": "parking",
             "name": "401 W Wisconsin Ave",
+            "address": "401 W Wisconsin Ave, Milwaukee, WI 53203",
             "price": "$$",
             "volunteer": false,
             "lat": 43.0383,
@@ -89,6 +91,7 @@
         {
             "type": "hotel",
             "name": "Hilton Milwaukee",
+            "address": "509 W Wisconsin Ave, Milwaukee, WI 53203",
             "lat": 43.0385,
             "lng": -87.9175,
             "links": [
@@ -101,6 +104,7 @@
         {
             "type": "hotel",
             "name": "The Marc Hotel",
+            "address": "640 N 6th St, Milwaukee, WI 53203",
             "lat": 43.0384,
             "lng": -87.9185,
             "links": [
@@ -113,6 +117,7 @@
         {
             "type": "hotel",
             "name": "DoubleTree by Hilton Milwaukee Downtown",
+            "address": "611 W Wisconsin Ave, Milwaukee, WI 53203",
             "lat": 43.0387,
             "lng": -87.9195,
             "links": [
@@ -125,6 +130,7 @@
         {
             "type": "hotel",
             "name": "SpringHill Suites by Marriott Milwaukee Downtown",
+            "address": "744 N Vel R Phillips Ave, Milwaukee, WI 53203",
             "lat": 43.0400,
             "lng": -87.9150,
             "links": [
@@ -137,6 +143,7 @@
         {
             "type": "hotel",
             "name": "Hyatt Regency Milwaukee",
+            "address": "333 W Kilbourn Ave, Milwaukee, WI 53203",
             "lat": 43.0413,
             "lng": -87.9148,
             "links": [
@@ -149,6 +156,7 @@
         {
             "type": "hotel",
             "name": "Fairfield by Marriott Inn & Suites Milwaukee Downtown",
+            "address": "710 N Dr Martin Luther King Jr Dr, Milwaukee, WI 53203",
             "lat": 43.0392,
             "lng": -87.9135,
             "links": [
@@ -161,6 +169,7 @@
         {
             "type": "hotel",
             "name": "Courtyard by Marriott Milwaukee Downtown",
+            "address": "300 W Michigan St, Milwaukee, WI 53203",
             "lat": 43.0378,
             "lng": -87.9137,
             "links": [
@@ -173,6 +182,7 @@
         {
             "type": "hotel",
             "name": "Hampton Inn & Suites Milwaukee Downtown",
+            "address": "176 W Wisconsin Ave, Milwaukee, WI 53203",
             "lat": 43.0392,
             "lng": -87.9117,
             "links": [
@@ -185,6 +195,7 @@
         {
             "type": "transport",
             "name": "Milwaukee Intermodal Station",
+            "address": "433 W St Paul Ave, Milwaukee, WI 53203",
             "lat": 43.0346,
             "lng": -87.9170,
             "links": [
@@ -210,14 +221,14 @@
         {
             "type": "entrance",
             "name": "Baird Center North Building Main Entrance",
-            "note": "406 W Kilbourn Ave, Milwaukee, WI",
+            "address": "406 W Kilbourn Ave, Milwaukee, WI 53203",
             "lat": 43.041358,
             "lng": -87.916474
         },
         {
             "type": "entrance",
             "name": "Baird Center South Building Main Entrance",
-            "note": "400 W Wisconsin Ave, Milwaukee, WI",
+            "address": "400 W Wisconsin Ave, Milwaukee, WI 53203",
             "lat": 43.03921,
             "lng": -87.91652
         },
@@ -225,7 +236,7 @@
             "type": "entrance",
             "icon": "car",
             "name": "Baird Center West Kilbourn Avenue Parking Entrance",
-            "note": "501 W Kilbourn Ave, Milwaukee, WI",
+            "address": "501 W Kilbourn Ave, Milwaukee, WI 53203",
             "lat": 43.04140,
             "lng": -87.91744
         },
@@ -233,14 +244,14 @@
             "type": "entrance",
             "icon": "car",
             "name": "Baird Center West Wells Street Parking Entrance",
-            "note": "500 W Wells St, Milwaukee, WI",
+            "address": "500 W Wells St, Milwaukee, WI 53203",
             "lat": 43.04047,
             "lng": -87.91716
         },
         {
             "type": "venue",
             "name": "Baird Center",
-            "note": "400 W Wisconsin Ave, Milwaukee, WI 53203",
+            "address": "400 W Wisconsin Ave, Milwaukee, WI 53203",
             "lat": 43.0397,
             "lng": -87.9172,
             "links": [
@@ -260,6 +271,7 @@
         {
             "type": "dining",
             "name": "DOC's Smokehouse",
+            "address": "754 N Vel R Phillips Ave, Milwaukee, WI 53203",
             "lat": 43.03988,
             "lng": -87.91586,
             "price": "$$",
@@ -274,6 +286,7 @@
         {
             "type": "dining",
             "name": "The Capital Grille",
+            "address": "310 W Wisconsin Ave, Milwaukee, WI 53203",
             "lat": 43.03909,
             "lng": -87.91589,
             "price": "$$$",
@@ -289,6 +302,7 @@
         {
             "type": "dining",
             "name": "Draft & Vessel",
+            "address": "401 W Wisconsin Ave, Milwaukee, WI 53203",
             "lat": 43.03872,
             "lng": -87.91711,
             "price": "$",
@@ -305,6 +319,7 @@
         {
             "type": "dining",
             "name": "3rd St. Market Hall",
+            "address": "275 W Wisconsin Ave, Milwaukee, WI 53203",
             "lat": 43.03848,
             "lng": -87.91450,
             "price": "$$",

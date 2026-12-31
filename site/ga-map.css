@@ -60,11 +60,18 @@
 }
 /* Label on its own row; buttons side by side below it, wrapping only if the popup is too narrow */
 .ga-popup .directions span { display: block; margin-bottom: 6px; font-weight: 700; }
+#gaMap .ga-popup .ga-copy,
 #gaMap .ga-popup .directions a {
   padding: 5px 9px; border: 1px solid #c8c8c8; border-radius: 4px;
   background: #f6f6f6; color: #222; text-decoration: none; font-weight: 400; white-space: nowrap;
   display: inline-block; margin: 0 6px 6px 0;
 }
+/* A button doesn't inherit the popup's font, and the Squarespace theme styles buttons itself */
+#gaMap .ga-popup .ga-copy {
+  margin: 5px 0; min-width: 100px; cursor: pointer; text-align: center;
+  font: inherit; letter-spacing: normal; text-transform: none;
+}
+#gaMap .ga-popup .ga-copy:hover,
 #gaMap .ga-popup .directions a:hover { background: #ebebeb; }
 
 .ga-legend {

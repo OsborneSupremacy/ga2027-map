@@ -84,6 +84,7 @@
 
   function popupHtml(p) {
     var html = '<div class="ga-popup"><b>' + esc(p.name) + '</b>';
+    if (p.address) html += addressHtml(p);
     if (p.price) html += '<br>Price: ' + esc(p.price);
     if (p.volunteer) html += '<br>Volunteer pass lot';
     if (p.note) html += '<br><span class="note">' + esc(p.note) + '</span>';
@@ -95,9 +96,37 @@
     return html + '</div>';
   }
 
-  // Route to the pin's coordinates rather than its name, since parking lots have no address the
-  // map apps can search for. On a phone, both links open the installed app; elsewhere they open the
-  // web version.
+  // The buttons carry no handler of their own, because Leaflet builds popups from an HTML string.
+  // One listener on the map (see render) handles them all.
+  function addressHtml(p) {
+    return '<br>' + esc(p.address) +
+      '<br><button type="button" class="ga-copy" aria-live="polite" data-address="' + esc(p.address) +
+      '">Copy address</button>';
+  }
+
+  function onCopyClick(e) {
+    var button = e.target.closest('.ga-copy');
+    if (!button) return;
+    function show(label) {
+      button.textContent = label;
+      clearTimeout(button.gaTimer);
+      button.gaTimer = setTimeout(function () { button.textContent = 'Copy address'; }, 2000);
+    }
+    // navigator.clipboard is missing on plain-http pages and in some in-app browsers. The address is
+    // still on screen to select by hand there.
+    if (!navigator.clipboard) {
+      show('Couldn\u2019t copy');
+      return;
+    }
+    navigator.clipboard.writeText(button.getAttribute('data-address')).then(
+      function () { show('Copied!'); },
+      function () { show('Couldn\u2019t copy'); }
+    );
+  }
+
+  // Route to the pin's coordinates rather than its name, since some parking lots have no address
+  // the map apps can search for. On a phone, both links open the installed app; elsewhere they
+  // open the web version.
   function directionsHtml(p) {
     var dest = p.lat + ',' + p.lng;
     var google = 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(dest);
@@ -166,6 +195,8 @@
       }
       return;
     }
+
+    el.addEventListener('click', onCopyClick);
 
     // Toggle layers on and off
     var overlays = {};

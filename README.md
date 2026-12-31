@@ -38,14 +38,16 @@ The Squarespace page's own header was removed on purpose, because on mobile it c
 ### Place fields
 
 ```json
-{ "type": "parking", "name": "Baird Center Garage", "price": "$$$", "volunteer": true,
-  "lat": 43.0410, "lng": -87.9168, "note": "Optional italic note",
+{ "type": "parking", "name": "332 State Lot",
+  "address": "332 W State St, Milwaukee, WI 53203", "price": "$$", "volunteer": true,
+  "lat": 43.0435, "lng": -87.9150, "note": "Optional italic note",
   "links": [{ "text": "Pre-pay", "url": "https://example.com" }] }
 ```
 
 - `type`: one of `parking`, `hotel`, `dining`, `entrance`, `transport`, `venue`, `warning`. It sets the pin color and icon, and which layer toggle controls the pin.
 - `name`, `lat`, `lng`: required. Each place needs a different name.
 - `icon`: optional. Replaces the type's usual icon for this one place. One of `parking`, `hotel`, `dining`, `entrance`, `car`, `building`, `train`, `truck`, `warning`. The icons are drawn in `ICONS` in `ga-map.js`, and a new one has to be added there and in `scripts/validate-places.mjs`.
+- `address`: optional. Shown in the popup with a **Copy address** button. Leave it out if there's no reliable street address, and the button doesn't appear.
 - `price` (`$` to `$$$`), `volunteer` (`true`/`false`), `note`, `links`: optional. Links must be `https://`.
 
 Every popup except `warning` pins gets Google Maps and Apple Maps directions buttons, built from `lat`/`lng`. Directions go to the pin itself, so put a parking pin on the lot's entrance.

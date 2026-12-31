@@ -18,7 +18,7 @@ try {
 }
 
 const TYPES = ['parking', 'hotel', 'dining', 'entrance', 'transport', 'venue', 'warning'];
-const PLACE_KEYS = ['type', 'icon', 'name', 'price', 'volunteer', 'note', 'links', 'lat', 'lng'];
+const PLACE_KEYS = ['type', 'icon', 'name', 'address', 'price', 'volunteer', 'note', 'links', 'lat', 'lng'];
 // Must match ICONS in site/ga-map.js
 const ICONS = ['parking', 'hotel', 'dining', 'entrance', 'car', 'building', 'train', 'truck', 'warning'];
 
@@ -67,6 +67,7 @@ if (!data || typeof data !== 'object' || Array.isArray(data)) {
       if (!inRange(p.lng, BOUNDS.lng)) errors.push(`${where}: lng must be a number near ${BOUNDS.lng.join('–')} (note the minus sign)`);
       if (p.price !== undefined && !/^\${1,3}$/.test(p.price)) errors.push(`${where}: price must be "$", "$$" or "$$$"`);
       if (p.volunteer !== undefined && typeof p.volunteer !== 'boolean') errors.push(`${where}: volunteer must be true or false, without quotes`);
+      if (p.address !== undefined && !isString(p.address)) errors.push(`${where}: address must be text`);
       if (p.note !== undefined && !isString(p.note)) errors.push(`${where}: note must be text`);
 
       if (p.links !== undefined) {
